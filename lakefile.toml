@@ -1,0 +1,21 @@
+name = "CliffAuto"
+defaultTargets = ["CliffAuto"]
+
+# Pinned to Tau Ceti at the exact commit used for the §4.1 formalization.
+# Mathlib and the other transitive pins come from Tau Ceti's lake-manifest.json.
+[[require]]
+name = "TauCeti"
+git = "https://github.com/tdupu/TauCeti"
+rev = "85ed0984159b8de1ed8c11541105bb1d89c787e4"
+
+# Public fork of AxiomMath/Stacks (Apache-2.0), pinned to the Mathlib revision used here.
+[[require]]
+name = "Stacks"
+git = "https://github.com/tdupu/Stacks"
+rev = "efea39c94732dcc706e8344b3d8793c266b64eb3"
+
+[[lean_lib]]
+name = "CliffAuto"
+roots = ["CliffAuto"]
+globs = ["CliffAuto", "CliffAuto.+"]
+leanOptions = { autoImplicit = false }
